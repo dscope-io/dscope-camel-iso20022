@@ -39,7 +39,7 @@
 
     <properties>
         <jdk.version>21</jdk.version>
-        <camel.version>4.20.0</camel.version>
+        <camel.version>4.22.3</camel.version>
         <slf4j.version>2.0.17</slf4j.version>
         <iso20022.version>SRU2025-10.3.4</iso20022.version>
         <jakarta.xml.bind.api.version>4.0.4</jakarta.xml.bind.api.version>
